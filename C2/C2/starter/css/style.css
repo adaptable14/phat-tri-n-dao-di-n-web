@@ -7,25 +7,25 @@ body {
     background-color: #fdfaf3;
 }
 
-/* Tiêu đề chính */
+
 h1 {
     font-size: 28px;
     color: #0e5a6d;
     text-transform: uppercase;
 }
 
-/* Khung giờ ngừng cấp nước */
+
 strong {
     color: #a3271c;
 }
 
-/* Lời nhắn */
+
 blockquote {
     font-style: italic;
     background-color: rgba(14, 90, 109, 0.1);
 }
 
-/* Chân trang */
+
 footer {
     font-size: 14px;
     color: #5b5b5b;
