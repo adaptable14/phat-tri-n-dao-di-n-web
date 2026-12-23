@@ -1,0 +1,52 @@
+Họ tên: Hà Duy Mạnh 
+Mã sinh viên : B26DTCN148
+Lớp:CNTT1
+Mã đề A
+
+Câu 1 : 
+Nguyên nhân: Trang HTML vẫn hiển thị chữ nhưng bị mất màu vì đường dẫn liên kết đến file CSS không chính xác. Trình duyệt không tìm thấy file CSS nên không thể áp dụng các định dạng.
+
+Cách sửa:
+
+Đường dẫn cũ:
+
+<link rel="stylesheet" href="style.css">
+
+Sửa thành:
+
+<link rel="stylesheet" href="css/style.css">
+
+Câu 2: 
+Cách sửa:
+
+<form action="/tim" method="get">
+    <label for="q">Từ khóa</label>
+    <input id="q" name="q" value="ảnh phố">
+    <input type="radio" name="buoi" value="sang" checked>
+    <input type="checkbox" name="tang" value="1">
+    <button type="submit">Tìm</button>
+</form>
+
+Giải thích:
+
+name="q" giúp gửi dữ liệu từ khóa.
+
+for="q" liên kết label với input.
+
+Radio được chọn sẽ gửi giá trị buoi=sang.
+
+Checkbox chưa tích nên không được gửi đi.
+
+Câu 3:  
+Ban đầu:
+
+Chữ A có màu teal.
+
+Chữ B có màu purple.
+
+Thêm vào cuối CSS để có màu navy:
+
+.note {
+    color: navy;
+}
+
